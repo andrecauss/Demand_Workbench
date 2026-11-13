@@ -64,7 +64,7 @@ Os requisitos funcionais originais estão preservados em [docs/references](docs/
 - [DM-011-Tag](docs/02-Domain/DM-011-Tag.md)
 - [DM-012-Forecast-Classification](docs/02-Domain/DM-012-Forecast-Classification.md)
 
-## 03 - Regras de negócio
+## 03 - Regras de negócio (BR - Business Rules)
 
 - [BR-001-Planning-Classification](docs/03-Business-Rules/BR-001-Planning-Classification.md)
 - [BR-002-Historical-Demand](docs/03-Business-Rules/BR-002-Historical-Demand.md)
@@ -85,7 +85,7 @@ Os requisitos funcionais originais estão preservados em [docs/references](docs/
 - [MOD-004-Forecast-Analytics](docs/04-Modules/MOD-004-Forecast-Analytics.md)
 - [MOD-005-Administration](docs/04-Modules/MOD-005-Administration.md)
 
-## 05 - Requisitos funcionais
+## 05 - Requisitos funcionais (Functional Requirement)
 
 - [FR-001](docs/05-Functional-Requirements/FR-001.md)
 - [FR-002](docs/05-Functional-Requirements/FR-002.md)
@@ -100,7 +100,7 @@ Os requisitos funcionais originais estão preservados em [docs/references](docs/
 - [DMD-005-Versioning](docs/06-Data-Model/DMD-005-Versioning.md)
 - [DMD-006-Metadata](docs/06-Data-Model/DMD-006-Metadata.md)
 
-## 07 - Fluxos de usuário
+## 07 - Fluxos de usuário - (UF - User Flow)
 
 - [UF-001-Forecast-Cycle](docs/07-User-Flows/UF-001-Forecast-Cycle.md)
 - [UF-002-Collaboration](docs/07-User-Flows/UF-002-Collaboration.md)
@@ -123,7 +123,7 @@ Os requisitos funcionais originais estão preservados em [docs/references](docs/
 - [RM-002-Phase-2](docs/09-Roadmap/RM-002-Phase-2.md)
 - [RM-003-Future-Ideas](docs/09-Roadmap/RM-003-Future-Ideas.md)
 
-## ADR
+## ADR - Architecture Decision Record
 
 - [ADR-001-Planning-Unit](docs/ADR/ADR-001-Planning-Unit.md)
 - [ADR-002-Aggregation-Strategy](docs/ADR/ADR-002-Aggregation-Strategy.md)
